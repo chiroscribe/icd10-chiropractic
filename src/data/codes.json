@@ -1,0 +1,800 @@
+[
+  {
+    "code": "M99.01",
+    "description": "Segmental and somatic dysfunction of cervical region",
+    "category": "spine_dysfunction",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": true,
+    "billable": true,
+    "notes": "Primary Medicare-covered diagnosis for chiropractic. Active corrective care only. AT modifier required."
+  },
+  {
+    "code": "M99.02",
+    "description": "Segmental and somatic dysfunction of thoracic region",
+    "category": "spine_dysfunction",
+    "region": "thoracic",
+    "medicareCovered": true,
+    "atModifierRequired": true,
+    "billable": true,
+    "notes": "Medicare-covered. AT modifier required for active treatment."
+  },
+  {
+    "code": "M99.03",
+    "description": "Segmental and somatic dysfunction of lumbar region",
+    "category": "spine_dysfunction",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": true,
+    "billable": true,
+    "notes": "Medicare-covered. AT modifier required. Most commonly billed chiropractic Medicare code."
+  },
+  {
+    "code": "M99.04",
+    "description": "Segmental and somatic dysfunction of sacral region",
+    "category": "spine_dysfunction",
+    "region": "sacral",
+    "medicareCovered": true,
+    "atModifierRequired": true,
+    "billable": true,
+    "notes": "Medicare-covered. AT modifier required."
+  },
+  {
+    "code": "M99.05",
+    "description": "Segmental and somatic dysfunction of pelvic region",
+    "category": "spine_dysfunction",
+    "region": "pelvic",
+    "medicareCovered": true,
+    "atModifierRequired": true,
+    "billable": true,
+    "notes": "Medicare-covered. AT modifier required."
+  },
+  {
+    "code": "M99.10",
+    "description": "Subluxation complex (vertebral) of head region",
+    "category": "subluxation_complex",
+    "region": "head",
+    "medicareCovered": false,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Maintenance care. NOT covered by Medicare. Document patient-pay clearly."
+  },
+  {
+    "code": "M99.11",
+    "description": "Subluxation complex (vertebral) of cervical region",
+    "category": "subluxation_complex",
+    "region": "cervical",
+    "medicareCovered": false,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Maintenance care. NOT covered by Medicare."
+  },
+  {
+    "code": "M99.12",
+    "description": "Subluxation complex (vertebral) of thoracic region",
+    "category": "subluxation_complex",
+    "region": "thoracic",
+    "medicareCovered": false,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Maintenance care. NOT covered by Medicare."
+  },
+  {
+    "code": "M99.13",
+    "description": "Subluxation complex (vertebral) of lumbar region",
+    "category": "subluxation_complex",
+    "region": "lumbar",
+    "medicareCovered": false,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Maintenance care. NOT covered by Medicare."
+  },
+
+  {
+    "code": "M54.2",
+    "description": "Cervicalgia",
+    "category": "pain",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Neck pain. Commonly used as supporting diagnosis alongside M99.0x."
+  },
+  {
+    "code": "M54.5",
+    "description": "Low back pain (deprecated 2021 — use M54.50, M54.51, M54.59)",
+    "category": "pain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": false,
+    "notes": "DEPRECATED. Use M54.50 (unspecified), M54.51 (vertebrogenic), or M54.59 (other) instead."
+  },
+  {
+    "code": "M54.50",
+    "description": "Low back pain, unspecified",
+    "category": "pain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Use when more specific etiology is undetermined."
+  },
+  {
+    "code": "M54.51",
+    "description": "Vertebrogenic low back pain",
+    "category": "pain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Added 2021. Use for vertebral-origin low back pain."
+  },
+  {
+    "code": "M54.59",
+    "description": "Other low back pain",
+    "category": "pain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Use for low back pain with specified non-vertebrogenic cause."
+  },
+  {
+    "code": "M54.6",
+    "description": "Pain in thoracic spine",
+    "category": "pain",
+    "region": "thoracic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M54.12",
+    "description": "Radiculopathy, cervical region",
+    "category": "radiculopathy",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M54.16",
+    "description": "Radiculopathy, lumbar region",
+    "category": "radiculopathy",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M54.17",
+    "description": "Radiculopathy, lumbosacral region",
+    "category": "radiculopathy",
+    "region": "lumbosacral",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Often paired with M99.03 for L5-S1 dysfunction with radiating symptoms."
+  },
+  {
+    "code": "M54.13",
+    "description": "Radiculopathy, cervicothoracic region",
+    "category": "radiculopathy",
+    "region": "cervicothoracic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M54.14",
+    "description": "Radiculopathy, thoracic region",
+    "category": "radiculopathy",
+    "region": "thoracic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M54.15",
+    "description": "Radiculopathy, thoracolumbar region",
+    "category": "radiculopathy",
+    "region": "thoracolumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M53.0",
+    "description": "Cervicocranial syndrome",
+    "category": "syndrome",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Headache of cervical origin."
+  },
+  {
+    "code": "M53.1",
+    "description": "Cervicobrachial syndrome",
+    "category": "syndrome",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Cervical pain with arm symptoms."
+  },
+
+  {
+    "code": "M50.20",
+    "description": "Other cervical disc displacement, unspecified cervical region",
+    "category": "disc_disorder",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M50.30",
+    "description": "Other cervical disc degeneration, unspecified cervical region",
+    "category": "disc_disorder",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M51.16",
+    "description": "Intervertebral disc disorders with radiculopathy, lumbar region",
+    "category": "disc_disorder",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M51.17",
+    "description": "Intervertebral disc disorders with radiculopathy, lumbosacral region",
+    "category": "disc_disorder",
+    "region": "lumbosacral",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M51.26",
+    "description": "Other intervertebral disc displacement, lumbar region",
+    "category": "disc_disorder",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M51.27",
+    "description": "Other intervertebral disc displacement, lumbosacral region",
+    "category": "disc_disorder",
+    "region": "lumbosacral",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M51.36",
+    "description": "Other intervertebral disc degeneration, lumbar region",
+    "category": "disc_disorder",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M62.830",
+    "description": "Muscle spasm of back",
+    "category": "muscle_spasm",
+    "region": "spine",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M62.831",
+    "description": "Muscle spasm of calf",
+    "category": "muscle_spasm",
+    "region": "lower_extremity",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M62.838",
+    "description": "Other muscle spasm",
+    "category": "muscle_spasm",
+    "region": "other",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M48.061",
+    "description": "Spinal stenosis, lumbar region without neurogenic claudication",
+    "category": "stenosis",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M48.062",
+    "description": "Spinal stenosis, lumbar region with neurogenic claudication",
+    "category": "stenosis",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M48.02",
+    "description": "Spinal stenosis, cervical region",
+    "category": "stenosis",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M25.50",
+    "description": "Pain in unspecified joint",
+    "category": "joint_pain",
+    "region": "joint",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": false,
+    "notes": "Use site-specific code where possible (M25.51x, M25.55x, etc.)."
+  },
+  {
+    "code": "M25.511",
+    "description": "Pain in right shoulder",
+    "category": "joint_pain",
+    "region": "shoulder",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M25.512",
+    "description": "Pain in left shoulder",
+    "category": "joint_pain",
+    "region": "shoulder",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M25.551",
+    "description": "Pain in right hip",
+    "category": "joint_pain",
+    "region": "hip",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M25.552",
+    "description": "Pain in left hip",
+    "category": "joint_pain",
+    "region": "hip",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M25.561",
+    "description": "Pain in right knee",
+    "category": "joint_pain",
+    "region": "knee",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M25.562",
+    "description": "Pain in left knee",
+    "category": "joint_pain",
+    "region": "knee",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M79.7",
+    "description": "Fibromyalgia",
+    "category": "myalgia",
+    "region": "systemic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M79.10",
+    "description": "Myalgia, unspecified site",
+    "category": "myalgia",
+    "region": "unspecified",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M79.18",
+    "description": "Myalgia, other site",
+    "category": "myalgia",
+    "region": "other",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "S13.4XXA",
+    "description": "Sprain of ligaments of cervical spine, initial encounter",
+    "category": "injury_sprain",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Common MVA/PI diagnosis. Initial encounter — switch to D (subsequent) or S (sequela) for follow-ups."
+  },
+  {
+    "code": "S13.4XXD",
+    "description": "Sprain of ligaments of cervical spine, subsequent encounter",
+    "category": "injury_sprain",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Subsequent encounter for cervical sprain follow-up visits."
+  },
+  {
+    "code": "S13.4XXS",
+    "description": "Sprain of ligaments of cervical spine, sequela",
+    "category": "injury_sprain",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Sequela of cervical sprain — for late effects."
+  },
+  {
+    "code": "S23.3XXA",
+    "description": "Sprain of ligaments of thoracic spine, initial encounter",
+    "category": "injury_sprain",
+    "region": "thoracic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "S23.3XXD",
+    "description": "Sprain of ligaments of thoracic spine, subsequent encounter",
+    "category": "injury_sprain",
+    "region": "thoracic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "S33.5XXA",
+    "description": "Sprain of ligaments of lumbar spine, initial encounter",
+    "category": "injury_sprain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Common MVA/PI lumbar sprain diagnosis. Auto-accident cases frequently pair with M99.03."
+  },
+  {
+    "code": "S33.5XXD",
+    "description": "Sprain of ligaments of lumbar spine, subsequent encounter",
+    "category": "injury_sprain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "S33.6XXA",
+    "description": "Sprain of sacroiliac joint, initial encounter",
+    "category": "injury_sprain",
+    "region": "sacroiliac",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "S16.1XXA",
+    "description": "Strain of muscle, fascia and tendon at neck level, initial encounter",
+    "category": "injury_strain",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Whiplash-associated cervical muscle strain. Common in MVA cases."
+  },
+  {
+    "code": "S16.1XXD",
+    "description": "Strain of muscle, fascia and tendon at neck level, subsequent encounter",
+    "category": "injury_strain",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "S39.012A",
+    "description": "Strain of muscle, fascia and tendon of lower back, initial encounter",
+    "category": "injury_strain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "S39.012D",
+    "description": "Strain of muscle, fascia and tendon of lower back, subsequent encounter",
+    "category": "injury_strain",
+    "region": "lumbar",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "R51.9",
+    "description": "Headache, unspecified",
+    "category": "headache",
+    "region": "head",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "R51.0",
+    "description": "Headache with orthostatic component",
+    "category": "headache",
+    "region": "head",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "G44.1",
+    "description": "Vascular headache, not elsewhere classified",
+    "category": "headache",
+    "region": "head",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "G44.209",
+    "description": "Tension-type headache, unspecified, not intractable",
+    "category": "headache",
+    "region": "head",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "G44.219",
+    "description": "Episodic tension-type headache, not intractable",
+    "category": "headache",
+    "region": "head",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "G43.909",
+    "description": "Migraine, unspecified, not intractable, without status migrainosus",
+    "category": "headache",
+    "region": "head",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "R26.2",
+    "description": "Difficulty in walking, not elsewhere classified",
+    "category": "symptom",
+    "region": "lower_extremity",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "R26.81",
+    "description": "Unsteadiness on feet",
+    "category": "symptom",
+    "region": "balance",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "R26.89",
+    "description": "Other abnormalities of gait and mobility",
+    "category": "symptom",
+    "region": "gait",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M62.81",
+    "description": "Muscle weakness (generalized)",
+    "category": "weakness",
+    "region": "systemic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M43.6",
+    "description": "Torticollis",
+    "category": "deformity",
+    "region": "cervical",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M40.00",
+    "description": "Postural kyphosis, site unspecified",
+    "category": "deformity",
+    "region": "thoracic",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M41.9",
+    "description": "Scoliosis, unspecified",
+    "category": "deformity",
+    "region": "spine",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "M75.30",
+    "description": "Calcific tendinitis of unspecified shoulder",
+    "category": "tendinitis",
+    "region": "shoulder",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M77.10",
+    "description": "Lateral epicondylitis, unspecified elbow",
+    "category": "tendinitis",
+    "region": "elbow",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Tennis elbow."
+  },
+  {
+    "code": "M77.00",
+    "description": "Medial epicondylitis, unspecified elbow",
+    "category": "tendinitis",
+    "region": "elbow",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true,
+    "notes": "Golfer's elbow."
+  },
+
+  {
+    "code": "G56.00",
+    "description": "Carpal tunnel syndrome, unspecified upper limb",
+    "category": "neuropathy",
+    "region": "wrist",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M79.601",
+    "description": "Pain in right arm",
+    "category": "extremity_pain",
+    "region": "arm",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M79.602",
+    "description": "Pain in left arm",
+    "category": "extremity_pain",
+    "region": "arm",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M79.605",
+    "description": "Pain in left leg, unspecified",
+    "category": "extremity_pain",
+    "region": "leg",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "M79.604",
+    "description": "Pain in right leg, unspecified",
+    "category": "extremity_pain",
+    "region": "leg",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "R29.898",
+    "description": "Other symptoms and signs involving the nervous and musculoskeletal systems",
+    "category": "symptom",
+    "region": "musculoskeletal",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "R29.5",
+    "description": "Transient paralysis",
+    "category": "symptom",
+    "region": "neuro",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+
+  {
+    "code": "G89.21",
+    "description": "Chronic pain due to trauma",
+    "category": "chronic_pain",
+    "region": "post_trauma",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "G89.29",
+    "description": "Other chronic pain",
+    "category": "chronic_pain",
+    "region": "other",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  },
+  {
+    "code": "G89.4",
+    "description": "Chronic pain syndrome",
+    "category": "chronic_pain",
+    "region": "other",
+    "medicareCovered": true,
+    "atModifierRequired": false,
+    "billable": true
+  }
+]

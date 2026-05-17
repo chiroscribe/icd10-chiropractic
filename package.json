@@ -1,0 +1,51 @@
+{
+  "name": "@chiroscribe/icd10-chiropractic",
+  "version": "0.1.0",
+  "description": "Curated ICD-10-CM diagnosis codes used in chiropractic practice, with Medicare-coverage flags, AT-modifier requirements, and clinical-usage notes.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./codes.json": "./src/data/codes.json"
+  },
+  "files": [
+    "dist",
+    "src/data/codes.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx --test src/index.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "icd-10",
+    "icd10",
+    "chiropractic",
+    "medicare",
+    "soap-notes",
+    "medical-coding",
+    "healthcare",
+    "ehr"
+  ],
+  "author": "ChiroScribe LLC <support@chiroscribe.io> (https://chiroscribe.io)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chiroscribe/icd10-chiropractic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chiroscribe/icd10-chiropractic/issues"
+  },
+  "homepage": "https://github.com/chiroscribe/icd10-chiropractic#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
